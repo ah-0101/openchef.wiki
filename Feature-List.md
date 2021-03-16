@@ -3,12 +3,12 @@
   * hosted live on Heroku 
      
 ## 2. Account Creation, Login, Demo-Login, Logout, Chef Login
-    * User can Sign up
-    * User can Login
-    * User can Logout
-    * User can use Demo-Login
-    * User needs to be Logged in to book a chef 
-    * Chef can create a chef account 
+  *   User can Sign up
+*     User can Login
+*     User can Logout
+*     User can use Demo-Login
+*     User needs to be Logged in to book a chef 
+*     Chef can create a chef account 
 
 ## 3.Search Bar
      * User can search for chefs based on everything either name, food type.
