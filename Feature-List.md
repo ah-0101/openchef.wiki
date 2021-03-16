@@ -15,7 +15,7 @@
 * If the User clicked on the chef profile they can view ratings, what type of food attached to the chef, and his comments
 
 ## 4.Crud a reservation 
-U* sers are able to book a chef
+* Users are able to book a chef
 * Users are able to edit/delete a reservation
 
 ## 5.Ratings and Reviews 
