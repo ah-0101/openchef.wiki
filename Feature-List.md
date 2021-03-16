@@ -12,7 +12,8 @@
 
 ## 3.Search Bar
      * User can search for chefs based on everything either name, food type.
-     * If the User clicked on the chef profile they can view ratings, what type of food attached to the chef, and his comments
+     * If the User clicked on the chef profile they can view ratings,
+        * what type of food attached to the chef, and his comments
 
 ## 4.Crud a reservation 
     * Users are able to book a chef
