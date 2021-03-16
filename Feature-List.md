@@ -1,8 +1,8 @@
 # Feature List
-## 1.Hosting on Heroku.
+## 1. Hosting on Heroku.
     * hosted live on Heroku 
      
-## 2.Account Creation, Login, Demo-Login, Logout
+## 2. Account Creation, Login, Demo-Login, Logout
     * User can Sign up
     * User can Login
     * User can Logout
