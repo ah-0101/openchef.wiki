@@ -3,27 +3,27 @@
 * Live hosting on Heroku 
      
 ## 2. Account Creation, Login, Demo-Login, Logout, Chef Login
-* User can Sign up
-* User can Login
-* User can Logout
-* User can use Demo-Login
-* User needs to be Logged in to book a chef 
-* Chef can create a chef account 
+* Users can Sign up
+* Users can Login
+* Users can Logout
+* Users can login as a Demo user
+* Users need to be logged in to book a chef
+* Chefs can create a chef account
 
 ## 3.Search Bar
-* User can search for chefs based on everything either name, food type.
-* If the User clicked on the chef profile they can view ratings, what type of food attached to the chef, and his comments
+* Users can search for chefs based on name and food types
+* Users can click on chefs to view their profile and their chef rating
 
-## 4.Crud a reservation 
-* Users are able to book a chef
-* Users are able to edit/delete a reservation
+## 4.CRUD a Reservation
+* Users can book a chef
+* Users can edit/delete a reservation with a chef
 
 ## 5.Ratings and Reviews 
-* User can leave a review if the chef got hired only.
-* Ratings will be formatted as 5 stars and comments for review.
+* Users can only leave a review after the hire date has passed
+* Users can also leave a star rating for the chef based on 5 stars
       
 ## 6.Favorites 
-* User can favorite a chef 
+* Users can favorite a chef 
 
 
 
