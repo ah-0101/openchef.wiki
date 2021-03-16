@@ -1,6 +1,6 @@
 # Feature List
 ## 1. Hosting on Heroku.
-    * hosted live on Heroku 
+  * hosted live on Heroku 
      
 ## 2. Account Creation, Login, Demo-Login, Logout, Chef Login
     * User can Sign up
