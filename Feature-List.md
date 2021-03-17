@@ -25,6 +25,11 @@
 ## 6.Favorites 
 * Users can favorite a chef 
 
+## 7.Chef Profile
+* On sign up, users will be able to select whether they are a chef or a regular user
+* Chefs will fill out a form where they can add their food-type, price per hour, and a profile picture
+* Chefs will be able to view the reservations that they have been booked for on their profile
+
 
 
      
