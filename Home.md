@@ -4,7 +4,7 @@
 ## [Feature List](./Feature-List)
 Check out the list of features for my app!
 
-## [User Stories and Acceptance Criteria](./user-stories-and-acceptance-criteria)
+## [User Stories](./user-stories)
 User Stories
 
 ## [Database Schema](./database-schema)
