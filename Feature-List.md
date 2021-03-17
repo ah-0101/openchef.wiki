@@ -18,7 +18,7 @@
 * Users can book a chef
 * Users can edit/delete a reservation with a chef
 
-## 5.Ratings and Reviews 
+## 5.CRUD Ratings and Reviews 
 * Users can only leave a review after the hire date has passed
 * Users can also leave a star rating for the chef based on 5 stars
       
