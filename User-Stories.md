@@ -123,7 +123,45 @@ As a logged-in user, I want to be able to create, edit, delete, and view all of 
   * When I go to my profile page
     * Then I am able to see a list of my current and past chef reservations
 
+## CRUD Ratings and Reviews
 
+As a logged in user I want to be able to leave a written rating and a star review for a Chef that I've hired.
+
+### Questions
+
+- Will I be able to edit/delete my review?
+  - Yes, the user can edit and remove their own reviews and ratings.
+- Will I be able to leave reviews and ratings for Chefs that I have booked but who have not yet cooked for me, or Chefs whom I have not yet hired?
+  - No, the user will only be able to review and rate Chefs after the date of hiring has passed.
+
+### Acceptance Criteria
+
+- When I try to leave a review for a Chef whom I have not yet hired,
+  - Then I will not have access to review or rate that Chef.
+- When I try to leave a review for a Chef whom I have hired, but whose hire date has not yet passed,
+  - Then I will not have access to review or rate that Chef.
+- When I try to leave a review for a Chef who has cooked for me,
+  - Then I can create, edit, and delete my review at any time.
+
+## Favorites
+
+As a registered user, I want to be able to add Chefs to my favorites list.
+
+### Question
+
+- Can I add a Chef to my favorites who has not cooked for me.
+  - Yes, a user can add any Chef to their favorite's list.
+- Can I unfavorite a Chef from my favorite's list?
+  - Yes.
+- Where will I be able to view my favorite Chef's list?
+  - The user can view their favorite's list on their profile page.
+
+### Acceptance Criteria
+
+- When I am on a Chef's profile page,
+  - Then I can click the "favorite" button/icon to add the Chef to my favorite's list.
+- When I am on my profile page,
+  - Then I can click the "remove" button to remove the Chef from my favorite's list.
 
 
 
