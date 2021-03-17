@@ -87,7 +87,7 @@ As a first-time user, I want to be able to try out the site with a demo user log
 
 As a logged-in user, I want to be able to use a search bar to search for chefs by name or cuisine type so that I can find chefs to my liking.
 
-###Questions
+### Questions
 * Where will the search bar be displayed?
   *The search bar will be displayed in the center of the Navigation Bar at the top of the page
 * How will the search results be displayed?
@@ -96,9 +96,35 @@ As a logged-in user, I want to be able to use a search bar to search for chefs b
 * What will be displayed in the Search Bar? 
   * The User will have to choose the date, the time, and the duration of the time they want the chef 
     for
-###Acceptance Criteria
+### Acceptance Criteria
 * Given that I am a logged-in user
   * When I want to search to book a chef for a particular date, time, and duration
+    * Then I will be presented with chefs that are available at that time
+  * When I want to search for a chef that can cook a particular food type
+    * Then I will be presented with all of the chefs that can cook that particular food type
+  * When I want to make a new search
+    * Then the new search results will be populated on the same page 
+
+## Reservations
+As a logged-in user, I want to be able to create, edit, delete, and view all of the reservations that I have made.
+
+### Questions
+* What information is needed to be able to create a reservation for a chef?
+  * Date, time, duration, Chef ID, User ID, and Location is needed for the reservation
+* How will the user be able to create the reservation?
+  * On a Chef's profile page, users will be able to click on a button that will present the user 
+    with a form where they are able to book a reservation for a chef.
+* Where will the user be able to see their reservations?
+  * Users will be able to view all of their reservations on their profile page
+### Acceptance Criteria 
+* Given that I am a logged in user,
+  * When I click on the button to book a chef
+    * Then I will be presented with a form to fill out the information needed to book a reservation
+  * When I go to my profile page
+    * Then I am able to see a list of my current and past chef reservations
+
+
+
 
 
 
