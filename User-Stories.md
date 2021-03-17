@@ -163,6 +163,20 @@ As a registered user, I want to be able to add Chefs to my favorites list.
 - When I am on my profile page,
   - Then I can click the "remove" button to remove the Chef from my favorite's list.
 
+## Chef Profile
+As a logged in chef, I want to be able to see all of my reservations, edit my Chef Profile Page, and view my reviews.
+
+### Questions
+- What content will a chef be able to edit on their profile page?
+    - The chef will be able to edit their food types, price, and bio
+- Where will a chef be able to view all of their reservations?
+    - The chef will be able to view all of their reservations on their dashboard
+## Acceptance Criteria
+- When I am on my profile page and want to edit my information
+  - Then I will be presented with a form to edit my current information
+- When I want to see all of my reservations
+  - Then I will be able to view all of the reservations on my dashboard 
+
 
 
 
