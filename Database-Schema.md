@@ -7,6 +7,7 @@
 | lastName | string | Not Null, 30 chars or less |
 | email | string | Not Null, Unique, 50 chars or less |
 | hashedPassword | string.binary | Not Null |
+| city | string | Not Null, 30 chars or less |
 | chef_id | integer | Foreign Key |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
@@ -32,22 +33,55 @@
 * Chefs `many-to-one` `Food_Types` association.
 * Chefs `one-to-one` `Users` association.
 ***
-## Comments
+## Food_Types
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| name | string | Not Null |
+| image | string | Not Null |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+### Model Associations:
+* Food_Types `one-to-many` Chefs association.
+***
+
+## Reservations
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
 | userId | integer | Foreign Key, Not Null |
-| postId | integer | Foreign Key, Not Null |
-| body | text | Not Null |
+| postId | integer | Foreign Key, Nullable |
+| commentId | integer | Foreign Key, Nullable |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 ### Model Associations:
 * `userId` references `Users` table.
 * `postId` references `Posts` table.
+* `commentId` references `Comments` table.
 * Migration `belongsTo` `Users` association.
-* Migration `belongsTo` `Posts` association.
+* Migration `belongsTo` `Posts` association. 
+* Migration `belongsTo` `Comments` association.  
 ***
-## Likes
+
+## Favorites
+| Attribute Name | Attribute Type | Constraints
+|---|---|---|
+| id | integer | Primary Key, Not Null |
+| userId | integer | Foreign Key, Not Null |
+| postId | integer | Foreign Key, Nullable |
+| commentId | integer | Foreign Key, Nullable |
+| createdAt | datetime | Not Null |
+| updatedAt | datetime | Not Null |
+### Model Associations:
+* `userId` references `Users` table.
+* `postId` references `Posts` table.
+* `commentId` references `Comments` table.
+* Migration `belongsTo` `Users` association.
+* Migration `belongsTo` `Posts` association. 
+* Migration `belongsTo` `Comments` association.  
+***
+
+## Reviews
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
 | id | integer | Primary Key, Not Null |
