@@ -19,3 +19,25 @@
   * Chef price
   * Chef specialty
   * Book-this-chef button
+
+* Check with Mitchell about displaying/querying for Chef availability to the user.
+
+# Chef Profile Page
+## Features
+* Detailed Chef profile
+  * Chef name
+  * Chef image
+  * Chef ratings
+  * Chef bio
+  * Chef food specialty
+  * Price
+  * Button to view chef reviews
+* Reservation form
+  * Finalize Reservation with Chef name (header)
+  * Date
+  * Time
+  * Duration
+  * Total cost
+  * Complete Reservation
+-- Upon Successful Reservation --
+* User gets redirected to their profile page to view their reservations
