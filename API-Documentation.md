@@ -5,6 +5,11 @@
 * `/chef/:chef_id`
   - includes: chef, food-types, reservations
 
+### /profile
+* A logged in chef will be able to view all of their current and past reservations:
+  * Query Reservations table
+    * chef_id === user.id (logged in user's id)
+
 ### /reservations
 
 
