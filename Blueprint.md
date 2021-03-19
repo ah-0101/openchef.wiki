@@ -31,9 +31,10 @@
   * Chef bio
   * Chef food specialty
   * Price
-  * Button to view chef reviews
+  * List view of chef reviews at the bottom
+    * Bonus to limit list of reviews to 10 and have a button to load more reviews.
 * Reservation form
-  * Finalize Reservation with Chef name (header)
+  * Make a Reservation
   * Date
   * Time
   * Duration
