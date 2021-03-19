@@ -91,11 +91,12 @@ As a logged-in user, I want to be able to use a search bar to search for chefs b
 * Where will the search bar be displayed?
   *The search bar will be displayed in the center of the Navigation Bar at the top of the page
 * How will the search results be displayed?
-  * User search results will be displayed as they are typing their result.
-  * Once a user hits enter, the top results of their search will show up on the same page
+  * Search will autocomplete as they are typing their search query.
+  * Once a user hits enter, the top results of their search will show up on the same page.
 * What will be displayed in the Search Bar? 
   * The User will have to choose the date, the time, and the duration of the time they want the chef 
     for
+
 ### Acceptance Criteria
 * Given that I am a logged-in user
   * When I want to search to book a chef for a particular date, time, and duration
