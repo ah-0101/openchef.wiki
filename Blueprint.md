@@ -42,3 +42,6 @@
   * Complete Reservation
 -- Upon Successful Reservation --
 * User gets redirected to their profile page to view their reservations
+
+# User Profile Page
+## Features
