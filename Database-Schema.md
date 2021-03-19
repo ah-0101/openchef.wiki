@@ -48,55 +48,45 @@
 ## Reservations
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-| id | integer | Primary Key, Not Null |
-| userId | integer | Foreign Key, Not Null |
-| postId | integer | Foreign Key, Nullable |
-| commentId | integer | Foreign Key, Nullable |
-| createdAt | datetime | Not Null |
-| updatedAt | datetime | Not Null |
+| id | integer | Primary Key, Not Null = False |
+| user_id | integer | Foreign Key, Not Null = False |
+| chef_id | integer | Foreign Key, Not Null = False |
+| event_date | date | Not Null = False |
+| event_time | datetime | Not Null = False |
+| duration | integer | Not Null = False |
+| createdAt | datetime | Not Null = False |
+| updatedAt | datetime | Not Null = False |
 ### Model Associations:
-* `userId` references `Users` table.
-* `postId` references `Posts` table.
-* `commentId` references `Comments` table.
-* Migration `belongsTo` `Users` association.
-* Migration `belongsTo` `Posts` association. 
-* Migration `belongsTo` `Comments` association.  
+* Reservations `many to one` `Users` (Through user_id) association.
+* Reservations `many to one` `Users`(Through chef_id) association. 
 ***
 
 ## Favorites
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-| id | integer | Primary Key, Not Null |
-| userId | integer | Foreign Key, Not Null |
-| postId | integer | Foreign Key, Nullable |
-| commentId | integer | Foreign Key, Nullable |
+| id | integer | Primary Key, Not Null = False |
+| user_id | integer | Foreign Key, Not Null = False |
+| chef_id | integer | Foreign Key, Not Null = False |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 ### Model Associations:
-* `userId` references `Users` table.
-* `postId` references `Posts` table.
-* `commentId` references `Comments` table.
-* Migration `belongsTo` `Users` association.
-* Migration `belongsTo` `Posts` association. 
-* Migration `belongsTo` `Comments` association.  
+* Favorites `many to one` `Users` (Through user_id) association.
+* Favorites `many to one` `Users`(Through chef_id) association.   
 ***
 
 ## Reviews
 | Attribute Name | Attribute Type | Constraints
 |---|---|---|
-| id | integer | Primary Key, Not Null |
-| userId | integer | Foreign Key, Not Null |
-| postId | integer | Foreign Key, Nullable |
-| commentId | integer | Foreign Key, Nullable |
+| id | integer | Primary Key, Not Null = False |
+| user_id | integer | Foreign Key, Not Null = False |
+| chef_id | integer | Foreign Key, Not Null = False |
+| rating | integer | Not Null = False |
+| comment | text | Not Null = False |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 ### Model Associations:
-* `userId` references `Users` table.
-* `postId` references `Posts` table.
-* `commentId` references `Comments` table.
-* Migration `belongsTo` `Users` association.
-* Migration `belongsTo` `Posts` association. 
-* Migration `belongsTo` `Comments` association.  
+* Favorites `many to one` `Users` (Through user_id) association.
+* Favorites `many to one` `Users`(Through chef_id) association.  
 ***
 
 ## Diagram Visual
