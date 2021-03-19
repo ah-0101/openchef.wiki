@@ -45,3 +45,12 @@
 
 # User Profile Page
 ## Features
+* (Default page) - List of reservations (newest to oldest)
+  * Current reservations
+  * Upcoming reservations
+* Account details (read only)
+  * Name
+  * Email
+  * Location
+* Favorite Chefs
+  * List of favorite chefs
