@@ -56,7 +56,7 @@
 ### Search Results Component 
 * Chef Div - name, rating, food-type, Booking Button
 
-# Page 4 - Individual Chef Page 
+# Page 4 - Chef Detail Page 
 
 ### NavBar
 * logo 
