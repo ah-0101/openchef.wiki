@@ -5,7 +5,7 @@
 ## Signup page
 * Signup form
 
-## Root page (Exactly like OpenTable's home page)
+## Initial Search page
 
 * Date
 * Time
