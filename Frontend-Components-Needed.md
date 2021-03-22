@@ -47,6 +47,12 @@
 * profile icon (and profile icon)
 * upcoming reservations via calendar icon
 
+### Search bar component
+* date 
+* time 
+* duration 
+* type input search bar
+
 ### Search Results Component 
 * Chef Div - name, rating, food-type, Booking Button
 
