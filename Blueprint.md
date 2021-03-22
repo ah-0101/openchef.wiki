@@ -1,8 +1,8 @@
 # Login page
 * Carousel of chef profile images or foods
 
-# Root page (Exactly like OpenTable's home page)
-## Features
+## Root page (Exactly like OpenTable's home page)
+
 * Date
 * Time
 * Duration
@@ -22,8 +22,8 @@
 
 * Check with Mitchell about displaying/querying for Chef availability to the user.
 
-# Chef Profile Page
-## Features
+## Chef Profile Page
+
 * Detailed Chef profile
   * Chef name
   * Chef image
@@ -43,8 +43,8 @@
 -- Upon Successful Reservation --
 * User gets redirected to their profile page to view their reservations
 
-# User Profile Page
-## Features
+## User Profile Page
+
 * (Default page) - List of reservations (newest to oldest)
   * Current reservations
   * Upcoming reservations
