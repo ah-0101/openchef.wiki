@@ -1,5 +1,9 @@
-# Login page
-* Carousel of chef profile images or foods
+## Login page
+* Background image
+* Login form/modal
+
+## Signup page
+* Signup form
 
 ## Root page (Exactly like OpenTable's home page)
 
