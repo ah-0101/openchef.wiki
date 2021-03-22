@@ -5,11 +5,23 @@
 * profile icon (and profile icon)
 * upcoming reservations via calendar icon
 
-### Search bar component
-* date 
-* time 
-* duration 
-* type input search bar
+### Login Form
+* email
+* password 
+* login button
+
+### Signup Form 
+* first name
+* last name
+* email
+* password 
+* confirm password 
+* are you a chef button
+* if so, open fields for 
+* bio 
+* food-type 
+* price 
+* profile image
 
 
 # Page 2 - Initial Search and Chef Scroll
@@ -51,6 +63,7 @@
 * Chef Rating
 * Chef Bio
 * Chef Food Type
+* Chef price 
 * Chef Profile Image
 * Food-type Image
 
@@ -61,6 +74,7 @@
 * Duration
 * Date
 * Time 
+* Total Price 
 * All Other fields we can get from user and chef information
 
 # Page 5 - My Profile (Will land on Reservations)
@@ -116,6 +130,24 @@
 * Date
 * Time 
 * All Other fields we can get from user and chef information
+
+### Login Form
+* email
+* password 
+* login button
+
+### Signup Form 
+* first name
+* last name
+* email
+* password 
+* confirm password 
+* are you a chef button
+* if so, open fields for 
+* bio 
+* food-type 
+* price 
+* profile image
 
 ### Navigation Tab for User Info
 * Reservations (Will be its own Component to display once selected)
