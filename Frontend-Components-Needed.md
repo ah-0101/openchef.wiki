@@ -45,7 +45,14 @@
 * profile icon (and profile icon)
 * upcoming reservations via calendar icon
 
-### Chef Information (I don't think that this is will be a separate component)
+### Chef Information 
+* Chef Name
+* Chef Location
+* Chef Rating
+* Chef Bio
+* Chef Food Type
+* Chef Profile Image
+* Food-type Image
 
 ### Chef Reviews
 * display divs of Reviewer name, Rating, and comment 
@@ -64,13 +71,16 @@
 * upcoming reservations via calendar icon
 
 ### Navigation Tab for User Info
-* Reservations
-* Favorites 
-* Reviews 
-* User Information 
+* Reservations (Will be its own Component to display once selected)
+* Favorites (Will be its own Component to display once selected)
+* Reviews (Will be its own Component to display once selected)
+* User Information (Will be its own Component to display once selected)
 * NOTE: Will have to have two different profiles for users and chef-users
 
+--------------------------------------------------------------------------------------------------------
 
+
+# All of the Components that we will need
 
 ### Search bar component
 * date 
@@ -79,9 +89,8 @@
 * type input search bar 
 
 ### Scroll Component
-* Will house the chef divs
+* With the chef divs
  
-
 ### NavBar
 * logo 
 * profile icon (and profile icon)
@@ -89,3 +98,28 @@
 
 ### Search Results Component 
 * Chef Div - name, rating, food-type, Booking Button
+
+### Chef Information 
+* Chef Name
+* Chef Location
+* Chef Rating
+* Chef Bio
+* Chef Food Type
+* Chef Profile Image
+* Food-type Image
+
+### Chef Reviews
+* display divs of Reviewer name, Rating, and comment
+
+### Make A Reservation Form 
+* Duration
+* Date
+* Time 
+* All Other fields we can get from user and chef information
+
+### Navigation Tab for User Info
+* Reservations (Will be its own Component to display once selected)
+* Favorites (Will be its own Component to display once selected)
+* Reviews (Will be its own Component to display once selected)
+* User Information (Will be its own Component to display once selected)
+* NOTE: Will have to have two different profiles for users and chef-users
