@@ -1,6 +1,6 @@
 # /api/
 
-## /user
+# /user
 
 - includes both users and chefs
 
@@ -12,43 +12,43 @@
 
 A chef can update their chef profile
 
-### /reservations
+# /reservations
 
 A logged in user will be able to view all of their current and past reservations:
 
 - Query Reservations table
 
-## GET
+### GET
 
 - Reservation.user_id === user.id (logged in user's id)
 
-## POST
+### POST
 
 - Post reservation
   - get chef_id from params
   - get user_id from session
   - get rest of info from form
 
-## PUT
+### PUT
 
 - Refer to POST
 - Starting state will be generated from store
 - Edit button
 
-## DELETE
+### DELETE
 
 - Find Reservation id and delete
 
-### /reservations_chef
+# /reservations_chef
 
 - A logged in chef will be able to view all of their current and past reservations:
 
-## GET
+### GET
 
 - Query Reservations table
   - Reservation.chef_id === user.id (logged in user's id)
 
-## /favorites
+# /favorites
 
 ### GET
 
@@ -65,7 +65,7 @@ A logged in user will be able to view all of their current and past reservations
 
 - Find favorite id and delete
 
-## /reviews
+# /reviews
 
 A logged in user will be able to view all of their reviews by clicking on a reviews button
 
@@ -89,7 +89,7 @@ Have an edit button that the user clicks on.
 
 - Find reviews id and delete
 
-## /reviews_chef
+# /reviews_chef
 
 A chef will be able to view all of their reviews on their profile page:
 
@@ -98,14 +98,14 @@ A chef will be able to view all of their reviews on their profile page:
 - Query Reviews table
   - Reviews.chef_id == user.id
 
-## /food-types
+# /food-types
 
 ### GET
 
 - Query Food-types table
   - Get all
 
-## Stores
+# Stores
 
 ### Session (logged in user)
 
