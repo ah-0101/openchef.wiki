@@ -1,5 +1,4 @@
 **# [live link](https://open-chef.herokuapp.com/login)**
-## [Live Link](https://ondesk.herokuapp.com/#/)
 ### LOGO GOES HERE
 # ![](https://i.postimg.cc/PUT-LOGO-HERE.png)
 
