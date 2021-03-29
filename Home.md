@@ -1,5 +1,5 @@
 **# [live link](https://open-chef.herokuapp.com/login)**
-### LOGO GOES HERE
+
 # ![](https://i.postimg.cc/PUT-LOGO-HERE.png)
 
 ## [Feature List](./Feature-List)
