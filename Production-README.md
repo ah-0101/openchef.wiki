@@ -42,7 +42,7 @@ $ flask run
 $ npm start
 
 ## database:
--flask db init 
+- flask db init 
 - flask db migrate 
 - flask db upgrade 
 - flask seed all 
