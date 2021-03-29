@@ -41,6 +41,13 @@ $ flask run
 #### Run front end server
 $ npm start
 
+## database:
+-flask db init 
+- flask db migrate 
+- flask db upgrade 
+- flask seed all 
+
+
 ## Hosting 
     1. Heroku
       * Heroku is a platform as a service that enables developers to build, run, and operate applications        entirely in the cloud.
