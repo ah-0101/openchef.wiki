@@ -85,8 +85,8 @@
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 ### Model Associations:
-* Favorites `many to one` `Users` (Through user_id) association.
-* Favorites `many to one` `Users`(Through chef_id) association.  
+* Reviews `many to one` `Users` (Through user_id) association.
+* Reviews `many to one` `Users`(Through chef_id) association.  
 ***
 
 ## Diagram Visual
